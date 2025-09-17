@@ -86,3 +86,32 @@ function flatten(a){
 }
 flatten(arr)
 console.log(flatArray)
+
+
+
+// Split array into two equal halves
+
+let arr = [1, 2, 3, 4, 5, 6];
+let mid=Math.floor(arr.length/2)
+let left=[]
+let right=[]
+for(let i=0;i<arr.length;i++){
+    if(i<mid){
+        left[left.length]=arr[i]
+    }else{
+        right[right.length]=arr[i]
+    }
+}
+console.log(left)
+console.log(right)
+
+
+
+// Reverse a string (e.g., "How Are You" → "woH erA uoY")
+
+let str = "How Are You";
+let str1=str.split(" ").map(x=>x.split("").reverse().join("")).join(" ")
+console.log(str1)
+
+
+
